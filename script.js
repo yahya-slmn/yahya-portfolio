@@ -72,13 +72,13 @@ const projects = {
         github: "https://github.com/yahya-slmn/business-insights-360",
         badges: ["Power BI", "Power Query", "DAX", "Star Schema", "1.8M+ Rows", "Executive Dashboard"],
         gallery: [
-            "Bi projects/business-insights-360/Screenshots/Home_view.png",
-            "Bi projects/business-insights-360/Screenshots/Executive_view.png",
-            "Bi projects/business-insights-360/Screenshots/Finance_view.png",
-            "Bi projects/business-insights-360/Screenshots/Sales_view.png",
-            "Bi projects/business-insights-360/Screenshots/Marketing_view.png",
-            "Bi projects/business-insights-360/Screenshots/Supply_Chain_view.png",
-            "Bi projects/business-insights-360/Screenshots/Data_Model.png"
+            "bi-projects/business-insights-360/Screenshots/Home_view.png",
+            "bi-projects/business-insights-360/Screenshots/Executive_view.png",
+            "bi-projects/business-insights-360/Screenshots/Finance_view.png",
+            "bi-projects/business-insights-360/Screenshots/Sales_view.png",
+            "bi-projects/business-insights-360/Screenshots/Marketing_view.png",
+            "bi-projects/business-insights-360/Screenshots/Supply_Chain_view.png",
+            "bi-projects/business-insights-360/Screenshots/Data_Model.png"
         ],
         skills: [
             "Modeled 1.8M+ rows using a clean star schema for scalable Power BI reporting.",
@@ -99,9 +99,9 @@ const projects = {
         github: "https://github.com/yahya-slmn/atliq-hospitality-analytics",
         badges: ["Power BI", "Hospitality Analytics", "ADR", "RevPAR", "DAX", "Revenue KPIs"],
         gallery: [
-            "Bi projects/atliq-hospitality-analytics/Screenshots/Home_Page.jpeg",
-            "Bi projects/atliq-hospitality-analytics/Screenshots/Executive_view.png",
-            "Bi projects/atliq-hospitality-analytics/Screenshots/Data_Model.png"
+            "bi-projects/atliq-hospitality-analytics/Screenshots/Home_Page.jpeg",
+            "bi-projects/atliq-hospitality-analytics/Screenshots/Executive_view.png",
+            "bi-projects/atliq-hospitality-analytics/Screenshots/Data_Model.png"
         ],
         skills: [
             "Built hospitality dashboards for ADR, RevPAR, occupancy %, realization %, and cancellation analysis.",
@@ -122,11 +122,11 @@ const projects = {
         github: "https://github.com/yahya-slmn/shield-insurance-analytics",
         badges: ["Power BI", "Insurance Analytics", "Advanced DAX", "Customer Segmentation", "Revenue", "Sales Mode"],
         gallery: [
-            "Bi projects/shield-insurance-analytics/Screenshots/Home_View.png",
-            "Bi projects/shield-insurance-analytics/Screenshots/General_view.png",
-            "Bi projects/shield-insurance-analytics/Screenshots/Sales_Mode_analysis.png",
-            "Bi projects/shield-insurance-analytics/Screenshots/Age_Group_analysis.png",
-            "Bi projects/shield-insurance-analytics/Screenshots/Data_Model.png"
+            "bi-projects/shield-insurance-analytics/Screenshots/Home_View.png",
+            "bi-projects/shield-insurance-analytics/Screenshots/General_view.png",
+            "bi-projects/shield-insurance-analytics/Screenshots/Sales_Mode_analysis.png",
+            "bi-projects/shield-insurance-analytics/Screenshots/Age_Group_analysis.png",
+            "bi-projects/shield-insurance-analytics/Screenshots/Data_Model.png"
         ],
         skills: [
             "Analyzed 26.84K customers and 989.25M INR premium revenue across insurance segments.",
@@ -147,9 +147,9 @@ const projects = {
         demo: "https://expense-tracking-analytics.streamlit.app",
         badges: ["Python", "FastAPI", "Streamlit", "MySQL", "REST API", "Analytics Dashboard"],
         gallery: [
-            "python projects/expense-tracking-analytics-system/screenshots/dashboard_overview.png",
-            "python projects/expense-tracking-analytics-system/screenshots/monthly_analytics.png",
-            "python projects/expense-tracking-analytics-system/screenshots/category_analysis.png"
+            "python-projects/expense-tracking-analytics-system/screenshots/dashboard_overview.png",
+            "python-projects/expense-tracking-analytics-system/screenshots/monthly_analytics.png",
+            "python-projects/expense-tracking-analytics-system/screenshots/category_analysis.png"
         ],
         skills: [
             "Built a FastAPI backend to create, update, retrieve, and analyze expense records.",
@@ -170,12 +170,12 @@ const projects = {
         demo: "https://ai-business-analytics-dashboard-fsvu2gr6odbjshe5bdvsgu.streamlit.app",
         badges: ["Python", "Streamlit", "Pandas", "Matplotlib", "Anomaly Detection", "Business Insights"],
         gallery: [
-            "python projects/ai-business-analytics-dashboard/screenshots/01_dashboard_overview.png",
-            "python projects/ai-business-analytics-dashboard/screenshots/02_kpi_section.png",
-            "python projects/ai-business-analytics-dashboard/screenshots/03_trend_analysis.png",
-            "python projects/ai-business-analytics-dashboard/screenshots/04_category_analysis.png",
-            "python projects/ai-business-analytics-dashboard/screenshots/05_anomaly_detection.png",
-            "python projects/ai-business-analytics-dashboard/screenshots/06_business_insights.png"
+            "python-projects/ai-business-analytics-dashboard/screenshots/01_dashboard_overview.png",
+            "python-projects/ai-business-analytics-dashboard/screenshots/02_kpi_section.png",
+            "python-projects/ai-business-analytics-dashboard/screenshots/03_trend_analysis.png",
+            "python-projects/ai-business-analytics-dashboard/screenshots/04_category_analysis.png",
+            "python-projects/ai-business-analytics-dashboard/screenshots/05_anomaly_detection.png",
+            "python-projects/ai-business-analytics-dashboard/screenshots/06_business_insights.png"
         ],
         skills: [
             "Built an interactive Streamlit dashboard for uploaded or prepared business datasets.",
@@ -195,12 +195,12 @@ const projects = {
         github: "https://github.com/yahya-slmn/sql-sales-order-analysis",
         badges: ["SQL", "MySQL", "Joins", "Aggregations", "Schema Design", "Business Queries"],
         gallery: [
-            "SQL projects/sql-sales-order-analysis/screenshots/sql_workbench_overview.png",
-            "SQL projects/sql-sales-order-analysis/screenshots/schema_design.png",
-            "SQL projects/sql-sales-order-analysis/screenshots/query_1_top_products.png",
-            "SQL projects/sql-sales-order-analysis/screenshots/query_2_city_analysis.png",
-            "SQL projects/sql-sales-order-analysis/screenshots/query_3_monthly_trend.png",
-            "SQL projects/sql-sales-order-analysis/screenshots/query_4_delivery_performance.png"
+            "sql-projects/sql-sales-order-analysis/screenshots/sql_workbench_overview.png",
+            "sql-projects/sql-sales-order-analysis/screenshots/schema_design.png",
+            "sql-projects/sql-sales-order-analysis/screenshots/query_1_top_products.png",
+            "sql-projects/sql-sales-order-analysis/screenshots/query_2_city_analysis.png",
+            "sql-projects/sql-sales-order-analysis/screenshots/query_3_monthly_trend.png",
+            "sql-projects/sql-sales-order-analysis/screenshots/query_4_delivery_performance.png"
         ],
         skills: [
             "Designed a clean SQL schema for sales-order analysis.",
@@ -220,13 +220,13 @@ const projects = {
         github: "https://github.com/yahya-slmn/retail-sales-sql-analytics",
         badges: ["SQL", "MySQL", "ERD", "Stored Procedures", "Functions", "Revenue Analysis"],
         gallery: [
-            "SQL projects/retail-sales-sql-analytics/screenshots/erd_diagram.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/database_volume.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/monthly_revenue_growth.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/monthly_sales_view_output.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/product_revenue_ranking.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/profit_margin_function.png",
-            "SQL projects/retail-sales-sql-analytics/screenshots/store_sales_procedure_output.png"
+            "sql-projects/retail-sales-sql-analytics/screenshots/erd_diagram.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/database_volume.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/monthly_revenue_growth.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/monthly_sales_view_output.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/product_revenue_ranking.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/profit_margin_function.png",
+            "sql-projects/retail-sales-sql-analytics/screenshots/store_sales_procedure_output.png"
         ],
         skills: [
             "Designed a retail database structure and documented the ERD for the project.",
