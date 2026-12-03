@@ -86,8 +86,7 @@ const projects = {
             "Created DAX measures for revenue, profitability, growth, and performance tracking.",
             "Used Power Query to clean, transform, and prepare business-ready datasets.",
             "Designed a stakeholder-ready analytics experience with slicers, navigation, and visual storytelling."
-        ],
-        link: "https://app.powerbi.com/view?r=eyJrIjoiYjRlYzdiNDMtZTM1Ny00ZGU3LWEwZjEtMjZlNDI3MWRjZmM3IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=12b8d28d202d035ab977"
+        ]
     },
 
     hotel: {
@@ -110,8 +109,7 @@ const projects = {
             "Created DAX KPIs for operational hospitality performance tracking.",
             "Designed an executive view with clean KPI cards, trends, and interactive filters.",
             "Structured visuals to support revenue-management and hotel-operations decisions."
-        ],
-        link: "https://app.powerbi.com/view?r=eyJrIjoiOTRkYmI0ZjUtMzZmNy00ZGU2LWI5NzgtODEzMmMxNmI4NjYzIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=c65bd517f429678dc156"
+        ]
     },
 
     shield: {
@@ -136,15 +134,14 @@ const projects = {
             "Built DAX measures for customer growth, revenue growth, and expected settlement tracking.",
             "Compared online and offline sales channels to highlight performance differences.",
             "Designed a final presentation-ready Power BI report with modern dark visual storytelling."
-        ],
-        link: "https://app.powerbi.com/view?r=eyJrIjoiYjNkOGU2NGUtNTAwYy00YjEyLTk5YTQtOGIzM2MyNGRlYzA3IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=272372f9a00609542007"
+        ]
     },
 
     pythonExpense: {
         title: "Expense Tracking Analytics System",
         category: "Python + FastAPI Project",
         domain: "Domain/Function: Expense Tracking, Financial Analytics, API Development",
-        description: "Full-stack expense tracking analytics application built with Python, FastAPI, Streamlit, and MySQL to manage expenses, connect a REST API, and visualize category and monthly spending patterns.",
+        description: "Full-stack expense tracking analytics application built with Python, FastAPI, Streamlit, and MySQL to manage expenses, connect a REST API, and visualize category and monthly spending patterns. The live demo runs on sample data; the FastAPI + MySQL version runs locally.",
         imageCaption: "Expense analytics system with dashboard overview, monthly trends, and category-level spending analysis.",
         github: "https://github.com/yahya-slmn/expense-tracking-analytics-system",
         demo: "https://expense-tracking-analytics.streamlit.app",
@@ -164,11 +161,11 @@ const projects = {
     },
 
     pythonAnalytics: {
-        title: "AI-Powered Business Analytics Dashboard",
+        title: "Business Analytics Dashboard",
         category: "Python + Streamlit Project",
         domain: "Domain/Function: Automated Data Analysis, Business Insights, Dashboarding",
-        description: "Python analytics dashboard that accepts business datasets, generates KPI summaries, trend analysis, category performance views, anomaly detection, and business insights through an interactive Streamlit interface.",
-        imageCaption: "AI-powered business analytics dashboard showing KPIs, trends, category analysis, anomaly detection, and insight sections.",
+        description: "Python analytics dashboard that accepts business datasets, generates KPI summaries, trend analysis, category performance views, statistical anomaly flags, and rule-based insights through an interactive Streamlit interface.",
+        imageCaption: "Business analytics dashboard showing KPIs, trends, category analysis, statistical anomaly flags, and rule-based insights.",
         github: "https://github.com/yahya-slmn/ai-business-analytics-dashboard",
         demo: "https://ai-business-analytics-dashboard-fsvu2gr6odbjshe5bdvsgu.streamlit.app",
         badges: ["Python", "Streamlit", "Pandas", "Matplotlib", "Anomaly Detection", "Business Insights"],
@@ -182,7 +179,7 @@ const projects = {
         ],
         skills: [
             "Built an interactive Streamlit dashboard for uploaded or prepared business datasets.",
-            "Generated KPI cards, trend analysis, category analysis, and anomaly-detection outputs.",
+            "Generated KPI cards, trend analysis, category analysis, statistical anomaly flags, and rule-based insights.",
             "Used pandas for data preparation, aggregation, and analytical calculations.",
             "Improved dashboard readability with formatted numbers, clean charts, and business-friendly sections.",
             "Designed the project to show how coding skills can automate the first layer of data analysis."
@@ -328,8 +325,8 @@ function openProjectModal(projectKey) {
     document.getElementById("modalDescription").textContent = project.description;
     document.getElementById("modalImageCaption").textContent = project.imageCaption;
 
-    setProjectLink("dashboardBtn", project.link);
     setProjectLink("demoBtn", project.demo);
+    document.getElementById("demoNote").hidden = !project.demo;
     setProjectLink("githubBtn", project.github);
     setProjectLink("linkedinBtn", project.linkedin);
 

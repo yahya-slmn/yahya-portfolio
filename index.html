@@ -5,6 +5,17 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Yahya Sleiman • Analytics Portfolio</title>
+    <meta name="description"
+        content="Yahya Sleiman, data analyst working in Power BI, SQL and Python. Seven projects with screenshots and code, and the ERP and HR products I founded and lead." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yahya-datafolio.netlify.app/" />
+    <meta property="og:title" content="Yahya Sleiman · Data Analyst (Power BI, SQL, Python)" />
+    <meta property="og:description"
+        content="Seven analytics projects with screenshots and code, and the ERP and HR products I founded and lead." />
+    <meta property="og:image" content="https://yahya-datafolio.netlify.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
@@ -24,6 +35,7 @@
             <a href="#education">Education</a>
             <a href="#skills">Skills</a>
             <a href="#certifications">Certifications</a>
+            <a href="#building">Building</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -32,7 +44,7 @@
     <main>
         <section class="home" id="home">
             <div class="home-content">
-                <h1>Hi, It's <span>Yahya</span></h1>
+                <h1>Yahya Sleiman</h1>
                 <p class="hero-title">Data Analyst: Power BI, SQL, Python</p>
                 <p class="hero-text">
                     I build business-intelligence experiences that turn raw data into clear decisions — combining
@@ -67,9 +79,6 @@
                     </a>
                     <a aria-label="WhatsApp" href="https://wa.me/966544040215" target="_blank">
                         <i class="bx bxl-whatsapp"></i>
-                    </a>
-                    <a aria-label="Phone" href="tel:+966544040215">
-                        <i class="bx bx-phone-call"></i>
                     </a>
                 </div>
             </div>
@@ -150,10 +159,6 @@
                     <p>Cleaned and shaped the data for Business Insights 360.</p>
                 </li>
                 <li>
-                    <h3>Power BI Service</h3>
-                    <p>All 3 dashboards are published; each project opens its live report.</p>
-                </li>
-                <li>
                     <h3>Data modeling</h3>
                     <p>Star schema over 1.8M+ rows in Business Insights 360; schema designs in both SQL case
                         studies.</p>
@@ -215,6 +220,34 @@
             </div>
         </section>
 
+        <section class="building reveal" id="building">
+            <h2 class="heading">What I'm <span>building</span></h2>
+            <p class="section-intro">Besides my analytics work, I founded and lead two business products, both in
+                Arabic and English.</p>
+            <div class="product-grid">
+                <article class="card product">
+                    <h3>Asas ERP <span>· Founder &amp; product lead</span></h3>
+                    <p>One app for a company's back office: purchasing, inventory, recipes, catering, payables and
+                        the general ledger. Bilingual purchase orders, supplier invoices read from their ZATCA QR code,
+                        and the input VAT report, VAT settlement journal and month close on a SOCPA chart of
+                        accounts.</p>
+                    <p class="product-stack"><strong>Stack:</strong> Next.js, React, TypeScript, PostgreSQL</p>
+                </article>
+                <article class="card product">
+                    <h3>StaffOn <span>· Founder &amp; product lead</span></h3>
+                    <p>Attendance and leave on the web and on the phone. Employees clock in at their work location,
+                        even with no signal (the punch is queued and sent later). Leave follows the Saudi Labour Law,
+                        and overtime counts only when a manager approves it.</p>
+                    <p class="product-stack"><strong>Stack:</strong> Next.js, FastAPI (Python), React Native (Expo),
+                        PostgreSQL</p>
+                </article>
+            </div>
+            <div class="how-i-work">
+                <h3>How I work</h3>
+                <p>Every change is test-first, checked by CI and independently reviewed before it merges.</p>
+            </div>
+        </section>
+
         <section class="projects reveal" id="projects">
             <h2 class="heading">Projects</h2>
             <p class="section-intro">Three Power BI dashboards, two Python apps and two SQL case studies. Open a
@@ -272,15 +305,16 @@
                             <span class="project-tag">Python</span>
                             <h4>Expense Tracker Analytics</h4>
                             <p>FastAPI | Streamlit | MySQL</p>
+                            <p>The live demo runs on sample data; the FastAPI + MySQL version runs locally.</p>
                         </div>
                     </div>
                     <div class="project-card" onclick="openProjectModal('pythonAnalytics')" role="button"
                         tabindex="0">
-                        <img alt="AI business analytics dashboard" loading="lazy"
+                        <img alt="Business analytics dashboard" loading="lazy"
                             src="python projects/ai-business-analytics-dashboard/screenshots/01_dashboard_overview.png" />
                         <div class="project-info">
                             <span class="project-tag">Python</span>
-                            <h4>AI Business Analytics Dashboard</h4>
+                            <h4>Business Analytics Dashboard</h4>
                             <p>Streamlit | Pandas | Business Insights</p>
                         </div>
                     </div>
@@ -380,7 +414,6 @@
             <a aria-label="Email" href="mailto:yahyasleiman01@gmail.com"><i class="bx bxs-envelope"></i></a>
             <a aria-label="WhatsApp" href="https://wa.me/966544040215" target="_blank"><i
                     class="bx bxl-whatsapp"></i></a>
-            <a aria-label="Phone" href="tel:+966544040215"><i class="bx bx-phone-call"></i></a>
         </div>
         <ul class="list">
             <li><a href="#home">Home</a></li>
@@ -404,12 +437,7 @@
                         <p class="modal-domain" id="modalDomain"></p>
                         <p id="modalDescription"></p>
                         <div class="modal-buttons">
-                            <a class="btn btn-primary" id="dashboardBtn" target="_blank">
-                                <i class="bx bxl-microsoft"></i>
-                                Live Dashboard
-                            </a>
-                            <a class="btn btn-primary" id="demoBtn" target="_blank"
-                                title="The app may take 20-40 seconds to wake up on first launch">
+                            <a class="btn btn-primary" id="demoBtn" target="_blank">
                                 <i class="bx bx-play-circle"></i>
                                 Live Demo
                             </a>
@@ -422,6 +450,7 @@
                                 LinkedIn Post
                             </a>
                         </div>
+                        <p class="demo-note" id="demoNote">Free hosting: may take about 30 seconds to wake up.</p>
                         <h4>Tools &amp; Skills</h4>
                         <div class="project-badges" id="modalBadges"></div>
                     </div>

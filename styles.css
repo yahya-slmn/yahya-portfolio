@@ -381,6 +381,42 @@ section {
     color: var(--muted);
 }
 
+/* ---------- What I'm Building ---------- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.product h3,
+.how-i-work h3 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.product h3 span {
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.product .product-stack {
+    margin-top: 1.6rem;
+    font-size: 1.4rem;
+    color: var(--text);
+}
+
+.how-i-work {
+    max-width: 64rem;
+    margin-top: 4rem;
+}
+
+.how-i-work p {
+    color: var(--muted);
+}
+
 /* ---------- Projects ---------- */
 .project-category + .project-category {
     margin-top: 6rem;
@@ -599,6 +635,12 @@ section {
     flex-wrap: wrap;
     gap: 1rem;
     margin: 2.4rem 0;
+}
+
+.demo-note {
+    margin: -1.4rem 0 2.4rem;
+    font-size: 1.3rem;
+    color: var(--muted);
 }
 
 .project-modal h4 {
@@ -914,7 +956,8 @@ section {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .modal-grid {
+    .modal-grid,
+    .product-grid {
         grid-template-columns: 1fr;
     }
 }
