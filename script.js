@@ -72,12 +72,12 @@ const projects = {
         github: "https://github.com/yahya-slmn/business-insights-360",
         badges: ["Power BI", "Power Query", "DAX", "Star Schema", "1.8M+ Rows", "Executive Dashboard"],
         gallery: [
-            "bi-projects/business-insights-360/Screenshots/Home_view.png",
-            "bi-projects/business-insights-360/Screenshots/Executive_view.png",
-            "bi-projects/business-insights-360/Screenshots/Finance_view.png",
-            "bi-projects/business-insights-360/Screenshots/Sales_view.png",
-            "bi-projects/business-insights-360/Screenshots/Marketing_view.png",
-            "bi-projects/business-insights-360/Screenshots/Supply_Chain_view.png",
+            "bi-projects/business-insights-360/Screenshots/Home_view.jpg",
+            "bi-projects/business-insights-360/Screenshots/Executive_view.jpg",
+            "bi-projects/business-insights-360/Screenshots/Finance_view.jpg",
+            "bi-projects/business-insights-360/Screenshots/Sales_view.jpg",
+            "bi-projects/business-insights-360/Screenshots/Marketing_view.jpg",
+            "bi-projects/business-insights-360/Screenshots/Supply_Chain_view.jpg",
             "bi-projects/business-insights-360/Screenshots/Data_Model.png"
         ],
         skills: [
@@ -122,7 +122,7 @@ const projects = {
         github: "https://github.com/yahya-slmn/shield-insurance-analytics",
         badges: ["Power BI", "Insurance Analytics", "Advanced DAX", "Customer Segmentation", "Revenue", "Sales Mode"],
         gallery: [
-            "bi-projects/shield-insurance-analytics/Screenshots/Home_View.png",
+            "bi-projects/shield-insurance-analytics/Screenshots/Home_View.jpg",
             "bi-projects/shield-insurance-analytics/Screenshots/General_view.png",
             "bi-projects/shield-insurance-analytics/Screenshots/Sales_Mode_analysis.png",
             "bi-projects/shield-insurance-analytics/Screenshots/Age_Group_analysis.png",
@@ -168,7 +168,7 @@ const projects = {
         imageCaption: "Business analytics dashboard showing KPIs, trends, category analysis, statistical anomaly flags, and rule-based insights.",
         github: "https://github.com/yahya-slmn/ai-business-analytics-dashboard",
         demo: "https://ai-business-analytics-dashboard-fsvu2gr6odbjshe5bdvsgu.streamlit.app",
-        badges: ["Python", "Streamlit", "Pandas", "Matplotlib", "Anomaly Detection", "Business Insights"],
+        badges: ["Python", "Streamlit", "Pandas", "Plotly", "Anomaly Flags", "Business Insights"],
         gallery: [
             "python-projects/ai-business-analytics-dashboard/screenshots/01_dashboard_overview.png",
             "python-projects/ai-business-analytics-dashboard/screenshots/02_kpi_section.png",
