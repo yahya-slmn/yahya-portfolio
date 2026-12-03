@@ -1,4 +1,19 @@
-document.documentElement.classList.add("js");
+/* ---------- Section Fade-in ----------
+   Sections are visible by default. The hidden starting state applies only
+   once the observer is running and <html> has the reveal-ready class. */
+if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0 });
+
+    document.querySelectorAll(".reveal").forEach(section => revealObserver.observe(section));
+    document.documentElement.classList.add("reveal-ready");
+}
 
 /* ---------- Mobile Menu ---------- */
 const menuIcon = document.getElementById("menu-icon");
@@ -41,24 +56,6 @@ function updateActiveNavLink() {
 
 window.addEventListener("scroll", updateActiveNavLink, { passive: true });
 updateActiveNavLink();
-
-/* ---------- Section Fade-in ---------- */
-const revealSections = document.querySelectorAll(".reveal");
-
-if ("IntersectionObserver" in window) {
-    const revealObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                revealObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.1 });
-
-    revealSections.forEach(section => revealObserver.observe(section));
-} else {
-    revealSections.forEach(section => section.classList.add("visible"));
-}
 
 /* ---------- Project Data ---------- */
 const projects = {

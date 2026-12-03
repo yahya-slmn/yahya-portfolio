@@ -879,13 +879,15 @@ section {
     color: var(--muted);
 }
 
-/* ---------- Fade-in (the only animation) ---------- */
-.js .reveal {
+/* ---------- Fade-in (the only animation) ----------
+   Sections are visible by default; script.js adds .reveal-ready to <html>
+   only once it is watching them. */
+.reveal-ready .reveal {
     opacity: 0;
-    transition: opacity 0.6s ease;
+    transition: opacity 0.3s ease;
 }
 
-.js .reveal.visible {
+.reveal-ready .reveal.visible {
     opacity: 1;
 }
 
@@ -894,7 +896,7 @@ section {
         scroll-behavior: auto;
     }
 
-    .js .reveal {
+    .reveal-ready .reveal {
         opacity: 1;
         transition: none;
     }
